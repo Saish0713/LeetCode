@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Saish0713/LeetCode/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/Saish0713/LeetCode/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Saish0713/LeetCode/tree/master/1672-richest-customer-wealth) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Saish0713/LeetCode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
