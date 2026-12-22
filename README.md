@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saish0713/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Saish0713/LeetCode/tree/master/0136-single-number) |
 | [0485-max-consecutive-ones](https://github.com/Saish0713/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0682-baseball-game](https://github.com/Saish0713/LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Saish0713/LeetCode/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/Saish0713/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Saish0713/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Saish0713/LeetCode/tree/master/0682-baseball-game) |
 | [1920-build-array-from-permutation](https://github.com/Saish0713/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Saish0713/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -71,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saish0713/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Stack
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/Saish0713/LeetCode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
